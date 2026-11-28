@@ -1,0 +1,13 @@
+{
+  "name": "structured-writing",
+  "owner": { "name": "Interflus" },
+  "plugins": [
+    {
+      "name": "structured-writing",
+      "source": "./",
+      "description": "Structured writing for Chinese and English: layout that carries meaning, plus a fixer for AI fake structure and a lint script.",
+      "author": { "name": "Interflus" }
+    }
+  ],
+  "description": "Structured writing skills (Chinese and English)."
+}
